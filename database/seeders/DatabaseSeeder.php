@@ -47,7 +47,7 @@ class DatabaseSeeder extends Seeder
             'picture' => 'avatars-3.png'
         ]);
 
-        // Menu data
+        // DUMMY
         $menuData = [
             [
                 'name' => 'Carne Guisada',
